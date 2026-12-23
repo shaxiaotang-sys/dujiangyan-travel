@@ -1,0 +1,654 @@
+html = r'''<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>遇见都江堰——拜水都江堰，问道青城山</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .image-figure {
+            margin: 12px 0 20px;
+        }
+
+        .image-figure img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .image-credit {
+            margin-top: 5px;
+            color: #888;
+            font-size: 12px;
+            line-height: 1.7;
+            text-align: left;
+        }
+
+        .image-credit a {
+            color: #9d2929;
+            text-decoration: none;
+        }
+
+        .image-credit a:hover {
+            text-decoration: underline;
+        }
+
+        .food-item {
+            padding: 15px 0;
+            border-bottom: 1px solid #e5e5e5;
+        }
+
+        .food-item h3 {
+            margin-top: 8px;
+        }
+
+        .food-note {
+            color: #888;
+            font-size: 13px;
+        }
+
+        /* 故事栏目 AI 生成图片 */
+        .story-figure {
+            margin: 22px 0 28px;
+            width: 100%;
+        }
+
+        .story-figure img {
+            display: block;
+            width: 100%;
+            max-width: 760px;
+            height: auto;
+            margin: 0 auto;
+            object-fit: contain;
+        }
+
+        .story-figure figcaption {
+            margin-top: 8px;
+            color: #999;
+            font-size: 12px;
+            text-align: center;
+            line-height: 1.7;
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="header-inner">
+        <div class="site-logo">
+            <h1>遇见都江堰</h1>
+            <p>拜水都江堰，问道青城山</p>
+        </div>
+    </div>
+</header>
+
+<div class="navbar">
+    <nav class="nav-inner">
+        <a href="#home" data-page="home" class="active">首页</a>
+        <a href="#culture" data-page="culture">水利文化</a>
+        <a href="#scenic" data-page="scenic">景点介绍</a>
+        <a href="#food" data-page="food">特色美食</a>
+        <a href="#route" data-page="route">旅游攻略</a>
+        <a href="#about" data-page="about">专题介绍</a>
+    </nav>
+</div>
+
+<main class="page-container">
+
+<!-- ================= 首页 ================= -->
+<section class="page-view active" id="home">
+
+    <div class="headline-section">
+        <h2>千年古堰，润泽天府</h2>
+        <p>走进世界文化遗产都江堰，感受人与自然和谐共生的东方智慧。</p>
+    </div>
+
+    <div class="main-layout">
+
+        <aside class="left-column">
+
+            <div class="module-heading">
+                <h3>水利文化</h3>
+            </div>
+
+            <figure class="image-figure">
+                <img src="images/deep-dig-low-weir.jpg" alt="深淘滩，低作堰">
+                <figcaption class="image-credit">
+                    图片来源：新华社｜胥冰洁 摄
+                    <a href="http://www.xinhuanet.com/20261127/c3146966271f4319acc78afd4e602abe/c.html" target="_blank" rel="noopener noreferrer">查看原报道</a>
+                </figcaption>
+            </figure>
+
+            <div class="side-story">
+                <h4>深淘滩，低作堰</h4>
+                <p>千年治水经验凝结成的六字诀，体现顺应自然、科学治水的智慧。</p>
+            </div>
+
+            <div class="module-heading">
+                <h3>城市名片</h3>
+            </div>
+
+            <div class="text-story">
+                <h4>天府之源</h4>
+                <p>都江堰滋养成都平原两千多年，是中国古代水利工程的杰出代表。</p>
+            </div>
+
+        </aside>
+
+        <section class="center-column">
+
+            <div class="module-heading">
+                <h3>特别报道</h3>
+            </div>
+
+            <figure class="image-figure">
+                <img src="images/hero.jpg" alt="都江堰水利工程全景" class="lead-image">
+                <figcaption class="image-credit">
+                    图片来源：新华社｜何勃 摄｜2025年7月
+                    <a href="http://www.news.cn/20251205/47478699532c46308610f2259c5bf08a/c.html" target="_blank" rel="noopener noreferrer">查看原报道</a>
+                </figcaption>
+            </figure>
+
+            <div class="lead-story">
+                <h2>都江堰：道法自然的千年答案</h2>
+                <p>公元前256年，李冰带领百姓修建都江堰。两千多年来，这座古老水利工程持续发挥着防洪、灌溉等作用。</p>
+                <a href="#culture" data-page="culture">阅读专题内容 →</a>
+            </div>
+
+            <div class="module-heading">
+                <h3>三大水利工程</h3>
+            </div>
+
+            <div class="feature-item">
+                <figure class="image-figure">
+                    <img src="images/fish-mouth.jpg" alt="鱼嘴分水工程">
+                    <figcaption class="image-credit">
+                        图片来源：新华社｜何勃 摄｜2025年7月4日
+                        <a href="http://www.xinhuanet.com/20261127/c3146966271f4319acc78afd4e602abe/c.html" target="_blank" rel="noopener noreferrer">查看原报道</a>
+                    </figcaption>
+                </figure>
+                <div>
+                    <h4>鱼嘴分水堤</h4>
+                    <p>利用地形和水流特点，将岷江分为内江和外江。</p>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <figure class="image-figure">
+                    <img src="images/feishayan.jpg" alt="飞沙堰">
+                    <figcaption class="image-credit">
+                        图片来源：新华社｜胥冰洁 摄｜2026年11月25日
+                        <a href="http://www.xinhuanet.com/20261127/c3146966271f4319acc78afd4e602abe/c.html" target="_blank" rel="noopener noreferrer">查看原报道</a>
+                    </figcaption>
+                </figure>
+                <div>
+                    <h4>飞沙堰溢洪道</h4>
+                    <p>帮助排洪排沙，减少泥沙进入内江。</p>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <figure class="image-figure">
+                    <img src="images/baopingkou.jpg" alt="宝瓶口">
+                    <figcaption class="image-credit">
+                        图片来源：新华社｜刘坤 摄｜2025年12月6日
+                        <a href="http://www.xinhuanet.com/20261127/c3146966271f4319acc78afd4e602abe/c.html" target="_blank" rel="noopener noreferrer">查看相关报道</a>
+                    </figcaption>
+                </figure>
+                <div>
+                    <h4>宝瓶口</h4>
+                    <p>控制进入成都平原的水量，发挥引水作用。</p>
+                </div>
+            </div>
+
+        </section>
+
+        <aside class="right-column">
+
+            <div class="module-heading">
+                <h3>旅行攻略</h3>
+            </div>
+
+            <div class="text-story">
+                <h4>一日游怎么玩？</h4>
+                <p>都江堰景区、南桥、灌县古城，感受古堰与古城风貌。</p>
+                <a href="#route" data-page="route">查看攻略 →</a>
+            </div>
+
+            <div class="module-heading">
+                <h3>山水风光</h3>
+            </div>
+
+            <figure class="image-figure">
+                <img src="images/qingchengshan.jpg" alt="青城山风光" class="detail-image">
+                <figcaption class="image-credit">
+                    图片来源：青城山图片资料｜原始摄影者及网页出处待核实
+                </figcaption>
+            </figure>
+
+            <div class="side-story">
+                <h4>青城天下幽</h4>
+                <p>走进青城山，感受山林之间的清幽与道教文化。</p>
+            </div>
+
+            <figure class="image-figure">
+                <img src="images/nanqiao.jpg" alt="都江堰南桥夜景" class="detail-image">
+                <figcaption class="image-credit">
+                    图片来源：轩视界图片资料｜南桥夜景
+                </figcaption>
+            </figure>
+
+            <div class="side-story">
+                <h4>南桥夜色</h4>
+                <p>夜幕降临，欣赏南桥灯光与岷江水色交相辉映。</p>
+            </div>
+
+        </aside>
+
+    </div>
+</section>
+
+
+<!-- ================= 水利文化 ================= -->
+<section class="page-view detail-page" id="culture">
+
+    <h2>都江堰：道法自然的千年答案</h2>
+    <p>千年古堰，润泽天府。走进都江堰，读懂中国古代治水智慧。</p>
+
+    <div class="detail-article">
+
+        <figure class="image-figure">
+            <img src="images/dujiangyan.jpg" alt="都江堰水利工程全景" class="detail-image">
+            <figcaption class="image-credit">
+                图片来源：都江堰水利工程图片资料｜具体摄影出处待核实
+            </figcaption>
+        </figure>
+
+        <h3>一、从水患到希望</h3>
+        <p>两千多年前，岷江水流湍急，汛期洪水常常威胁成都平原。当地百姓长期受到水患困扰，治水成为关系生活与生产的重要问题。</p>
+
+        <figure class="story-figure">
+            <img src="images/story-01.jpg" alt="岷江水患与百姓生活">
+            <figcaption>AI生成图片｜用于故事氛围展示，非历史实景照片</figcaption>
+        </figure>
+
+        <p>公元前256年，秦国蜀郡守李冰带领当地百姓修建都江堰。治水者没有简单地修筑高大堤坝，而是结合当地地形和水流特点，探索出顺势而为的治水方式。</p>
+
+        <figure class="story-figure">
+            <img src="images/story-02.jpg" alt="李冰带领百姓踏勘岷江并决定顺势治水">
+            <figcaption>AI生成图片｜用于故事氛围展示，非历史实景照片</figcaption>
+        </figure>
+
+        <h3>二、三大工程的智慧</h3>
+
+        <h4>鱼嘴分水堤</h4>
+        <p>鱼嘴将岷江分为内江和外江，利用水流规律实现分水，让内江为成都平原提供灌溉水源。</p>
+
+        <figure class="story-figure">
+            <img src="images/story-03.jpg" alt="鱼嘴分水工程示意场景">
+            <figcaption>AI生成图片｜用于故事氛围展示，非历史实景照片</figcaption>
+        </figure>
+
+        <figure class="image-figure">
+            <img src="images/fish-mouth.jpg" alt="鱼嘴分水工程" class="detail-image">
+            <figcaption class="image-credit">
+                图片来源：新华社｜何勃 摄｜2025年7月4日
+                <a href="http://www.xinhuanet.com/20261127/c3146966271f4319acc78afd4e602abe/c.html" target="_blank" rel="noopener noreferrer">查看原报道</a>
+            </figcaption>
+        </figure>
+
+        <h4>飞沙堰溢洪道</h4>
+        <p>飞沙堰承担泄洪排沙的作用，在洪水时期帮助排出多余江水，减少泥沙进入内江。</p>
+
+        <figure class="story-figure">
+            <img src="images/story-04.jpg" alt="飞沙堰泄洪排沙的场景">
+            <figcaption>AI生成图片｜用于故事氛围展示，非历史实景照片</figcaption>
+        </figure>
+
+        <figure class="image-figure">
+            <img src="images/feishayan.jpg" alt="飞沙堰" class="detail-image">
+            <figcaption class="image-credit">
+                图片来源：新华社｜胥冰洁 摄｜2026年11月25日
+                <a href="http://www.xinhuanet.com/20261127/c3146966271f4319acc78afd4e602abe/c.html" target="_blank" rel="noopener noreferrer">查看原报道</a>
+            </figcaption>
+        </figure>
+
+        <h4>宝瓶口</h4>
+        <p>宝瓶口控制进入灌区的水量，是都江堰引水系统的重要组成部分。</p>
+
+        <figure class="story-figure">
+            <img src="images/story-05.jpg" alt="宝瓶口控制水量的场景">
+            <figcaption>AI生成图片｜用于故事氛围展示，非历史实景照片</figcaption>
+        </figure>
+
+        <figure class="image-figure">
+            <img src="images/baopingkou.jpg" alt="宝瓶口" class="detail-image">
+            <figcaption class="image-credit">
+                图片来源：新华社｜刘坤 摄｜2025年12月6日
+                <a href="http://www.xinhuanet.com/20261127/c3146966271f4319acc78afd4e602abe/c.html" target="_blank" rel="noopener noreferrer">查看相关报道</a>
+            </figcaption>
+        </figure>
+
+        <h3>三、从水患到天府之国</h3>
+        <p>都江堰建成后，成都平原逐渐形成旱涝保收的农业生产条件，有了“水旱从人，不知饥馑”的景象。这座工程也成为滋养天府之国的重要水利基础。</p>
+
+        <figure class="story-figure">
+            <img src="images/story-06.jpg" alt="都江堰建成后水利灌溉滋养成都平原">
+            <figcaption>AI生成图片｜用于故事氛围展示，非历史实景照片</figcaption>
+        </figure>
+
+        <h3>四、千年传承与岁修智慧</h3>
+
+        <figure class="image-figure">
+            <img src="images/deep-dig-low-weir.jpg" alt="深淘滩，低作堰" class="detail-image">
+            <figcaption class="image-credit">
+                图片来源：新华社｜胥冰洁 摄
+                <a href="http://www.xinhuanet.com/20261127/c3146966271f4319acc78afd4e602abe/c.html" target="_blank" rel="noopener noreferrer">查看原报道</a>
+            </figcaption>
+        </figure>
+
+        <p>都江堰能够长期发挥作用，离不开历代治水者的维护。“深淘滩，低作堰”凝结了长期积累的岁修经验，体现了因地制宜、顺应水势的治水理念。</p>
+
+        <figure class="story-figure">
+            <img src="images/story-07.jpg" alt="都江堰岁修与放水节的人水和谐场景">
+            <figcaption>AI生成图片｜用于故事氛围展示，非历史实景照片</figcaption>
+        </figure>
+
+        <figure class="image-figure">
+            <img src="images/water-release-festival.jpg" alt="都江堰放水节" class="detail-image">
+            <figcaption class="image-credit">
+                图片来源：新华社｜江宏景 摄｜2025年4月4日
+                <a href="https://www.news.cn/" target="_blank" rel="noopener noreferrer">新华社网站</a>
+            </figcaption>
+        </figure>
+
+        <h4>放水节：延续千年的文化记忆</h4>
+        <p>放水节通过砍杩槎等传统仪式，展现都江堰水利文化的传承，也寄托着人们对丰收与平安的美好愿望。</p>
+
+        <h3>五、道法自然，人水共生</h3>
+        <p>两千多年来，都江堰持续服务于灌溉、城市供水和生态保护。它不仅是一项伟大的水利工程，也体现了尊重自然规律、与自然和谐共生的东方智慧。</p>
+
+    </div>
+</section>
+
+
+<!-- ================= 景点介绍 ================= -->
+<section class="page-view detail-page" id="scenic">
+
+    <h2>景点介绍</h2>
+    <p>走进都江堰，探索古堰、青山与古城的魅力。</p>
+
+    <div class="detail-article">
+
+        <h3>都江堰水利工程</h3>
+        <figure class="image-figure">
+            <img src="images/dujiangyan.jpg" alt="都江堰水利工程" class="detail-image">
+            <figcaption class="image-credit">图片来源：都江堰水利工程图片资料｜具体出处待核实</figcaption>
+        </figure>
+        <p>两千多年的水利工程，展现古人的治水智慧。</p>
+
+        <h3>鱼嘴分水堤</h3>
+        <figure class="image-figure">
+            <img src="images/fish-mouth.jpg" alt="鱼嘴分水堤" class="detail-image">
+            <figcaption class="image-credit">
+                图片来源：新华社｜何勃 摄｜2025年7月4日
+                <a href="http://www.xinhuanet.com/20261127/c3146966271f4319acc78afd4e602abe/c.html" target="_blank" rel="noopener noreferrer">查看原报道</a>
+            </figcaption>
+        </figure>
+        <p>都江堰水利工程的重要组成部分，承担分水功能。</p>
+
+        <h3>飞沙堰</h3>
+        <figure class="image-figure">
+            <img src="images/feishayan.jpg" alt="飞沙堰" class="detail-image">
+            <figcaption class="image-credit">
+                图片来源：新华社｜胥冰洁 摄｜2026年11月25日
+                <a href="http://www.xinhuanet.com/20261127/c3146966271f4319acc78afd4e602abe/c.html" target="_blank" rel="noopener noreferrer">查看原报道</a>
+            </figcaption>
+        </figure>
+        <p>发挥泄洪排沙作用，保障水利工程正常运行。</p>
+
+        <h3>宝瓶口</h3>
+        <figure class="image-figure">
+            <img src="images/baopingkou.jpg" alt="宝瓶口" class="detail-image">
+            <figcaption class="image-credit">
+                图片来源：新华社｜刘坤 摄｜2025年12月6日
+                <a href="http://www.xinhuanet.com/20261127/c3146966271f4319acc78afd4e602abe/c.html" target="_blank" rel="noopener noreferrer">查看相关报道</a>
+            </figcaption>
+        </figure>
+        <p>控制进入灌区的水量，是引水系统的重要部分。</p>
+
+        <h3>青城山</h3>
+        <figure class="image-figure">
+            <img src="images/qingchengshan.jpg" alt="青城山" class="detail-image">
+            <figcaption class="image-credit">图片来源：青城山图片资料｜原始出处待核实</figcaption>
+        </figure>
+        <p>青城山以幽静的山林环境和深厚的道教文化闻名。</p>
+
+        <h3>南桥</h3>
+        <figure class="image-figure">
+            <img src="images/nanqiao.jpg" alt="南桥夜景" class="detail-image">
+            <figcaption class="image-credit">图片来源：轩视界图片资料｜南桥夜景</figcaption>
+        </figure>
+        <p>夜晚的南桥灯光璀璨，是都江堰具有代表性的城市景观。</p>
+
+    </div>
+</section>
+
+
+
+<!-- ================= 美食栏目 ================= -->
+<section id="food" class="page-view">
+
+    <div class="detail-page">
+
+        <h2>都江堰特色美食</h2>
+        <p>寻味天府，品尝都江堰的烟火气。从街头小吃到传统炖菜，感受当地饮食文化。</p>
+
+        <div class="detail-article">
+
+            <!-- 葱葱卷 -->
+            <div class="food-item">
+                <div class="food-layout">
+                    <img src="images/congcongjuan.jpg"
+                         alt="都江堰特色小吃葱葱卷">
+                    <div class="food-content">
+                        <h3>01　葱葱卷</h3>
+                        <p>
+                            葱葱卷是四川地区颇具特色的街头小吃。
+                            薄薄的面皮包裹着新鲜蔬菜丝，
+                            再搭配酸甜或麻辣风味的调料，
+                            口感清爽丰富，是感受当地街头美食的好选择。
+                        </p>
+                        <p class="food-note">推荐体验：街头小吃、特色小食</p>
+                    </div>
+                </div>
+                <p class="image-credit">
+                    图片来源：请填写实际下载图片的原始网页及摄影者信息。
+                </p>
+            </div>
+
+            <!-- 白果炖鸡 -->
+            <div class="food-item">
+                <div class="food-layout">
+                    <img src="images/baiguoji.jpg"
+                         alt="青城山白果炖鸡">
+                    <div class="food-content">
+                        <h3>02　白果炖鸡</h3>
+                        <p>
+                            白果炖鸡是青城山一带具有代表性的传统风味菜肴。
+                            以鸡肉和白果为主要食材，经过慢火炖煮，
+                            汤汁鲜香，鸡肉软嫩，体现了川菜中注重食材
+                            本味的饮食特色。
+                        </p>
+                        <p class="food-note">推荐体验：传统炖菜、汤品</p>
+                    </div>
+                </div>
+                <p class="image-credit">
+                    图片来源：请填写实际下载图片的原始网页及摄影者信息。
+                </p>
+            </div>
+
+            <!-- 青城山老腊肉 -->
+            <div class="food-item">
+                <div class="food-layout">
+                    <img src="images/laorou.jpg"
+                         alt="青城山老腊肉">
+                    <div class="food-content">
+                        <h3>03　青城山老腊肉</h3>
+                        <p>
+                            腊肉是四川传统饮食文化中的重要组成部分。
+                            经过腌制、烟熏等传统工序，肉质紧实，
+                            带有独特的熏香风味。蒸食、炒食都别具特色，
+                            是体验四川乡土风味的一道美食。
+                        </p>
+                        <p class="food-note">推荐体验：传统腊味、家常川菜</p>
+                    </div>
+                </div>
+                <p class="image-credit">
+                    图片来源：请填写实际下载图片的原始网页及摄影者信息。
+                </p>
+            </div>
+
+            <!-- 四川冻糕 -->
+            <div class="food-item">
+                <div class="food-layout">
+                    <img src="images/donggao.jpg"
+                         alt="四川传统冻糕">
+                    <div class="food-content">
+                        <h3>04　四川冻糕</h3>
+                        <p>
+                            冻糕是一种具有四川地方风味的传统糕点。
+                            成品口感松软，带有淡淡的米香，
+                            甜度适中，适合作为饭后甜点或休闲小吃。
+                            一口冻糕，也能感受到四川传统糕点的朴实风味。
+                        </p>
+                        <p class="food-note">推荐体验：传统糕点、休闲甜品</p>
+                    </div>
+                </div>
+                <p class="image-credit">
+                    图片来源：请填写实际下载图片的原始网页及摄影者信息。
+                </p>
+            </div>
+
+            <!-- 砂锅米线 -->
+            <div class="food-item">
+                <div class="food-layout">
+                    <img src="images/shaguo-mixian.jpg"
+                         alt="砂锅米线">
+                    <div class="food-content">
+                        <h3>05　砂锅米线</h3>
+                        <p>
+                            砂锅米线以热汤和米线为基础，
+                            搭配肉类、蔬菜等丰富配料。
+                            砂锅加热后汤汁滚烫，米线爽滑，
+                            是适合旅行途中品尝的一道暖心美食。
+                        </p>
+                        <p class="food-note">推荐体验：热汤主食、地方餐饮</p>
+                    </div>
+                </div>
+                <p class="image-credit">
+                    图片来源：请填写实际下载图片的原始网页及摄影者信息。
+                </p>
+            </div>
+
+            <h3>寻味小贴士</h3>
+            <p>
+                游览都江堰景区和青城山时，可以在周边餐饮街区
+                寻找当地特色小吃。不同店铺的制作方式和口味
+                可能有所不同，建议根据实际营业情况选择。
+            </p>
+
+            <p class="food-note">
+                说明：以上美食包含四川及青城山周边常见风味，
+                并非全部为都江堰独有菜品。
+            </p>
+
+        </div>
+    </div>
+</section>
+<!-- ================= 美食栏目结束 ================= -->
+
+
+
+<!-- ================= 旅游攻略 ================= -->
+<section class="page-view detail-page" id="route">
+
+    <h2>都江堰旅游攻略</h2>
+    <p>合理安排时间，开启一场古堰与青山相伴的旅程。</p>
+
+    <div class="detail-article">
+
+        <h3>一、一日游路线</h3>
+        <p><strong>推荐路线：</strong>都江堰景区 → 灌县古城 → 南桥</p>
+        <p>上午游览都江堰水利工程，了解鱼嘴、飞沙堰和宝瓶口的治水智慧；下午前往灌县古城，感受老街风貌；傍晚到南桥欣赏岷江夜景。</p>
+
+        <h3>二、两日游路线</h3>
+        <p><strong>第一天：</strong>都江堰景区 → 灌县古城 → 南桥。</p>
+        <p>深入了解千年水利工程，品尝当地特色美食，感受古城夜色。</p>
+        <p><strong>第二天：</strong>青城山 → 周边休闲游览。</p>
+        <p>走进青城山，体验山林风光与道教文化，享受悠闲的旅行时光。</p>
+
+        <h3>三、出行准备</h3>
+        <p>出发前查询景区开放时间、门票政策和交通安排。节假日期间建议提前规划行程。</p>
+        <p>青城山游览涉及山路，建议穿着舒适防滑的鞋子，并根据天气准备雨具。</p>
+
+        <h3>四、游览小贴士</h3>
+        <p>1. 游览水利工程时，请遵守景区规定，不要进入未开放区域。</p>
+        <p>2. 山区天气变化较快，建议关注天气预报。</p>
+        <p>3. 合理安排游览时间，避免行程过于紧凑。</p>
+        <p>4. 保护景区环境，不乱扔垃圾，不破坏文物和自然景观。</p>
+
+    </div>
+</section>
+
+
+<!-- ================= 专题介绍 ================= -->
+<section class="page-view detail-page" id="about">
+
+    <h2>专题介绍</h2>
+    <p>遇见都江堰，了解千年水利文化，发现家乡之美。</p>
+
+    <div class="detail-article">
+
+        <h3>项目主题</h3>
+        <p>都江堰旅游宣传——我的家乡旅游攻略。</p>
+
+        <h3>故事主题</h3>
+        <p>《都江堰：道法自然的千年答案》</p>
+
+        <p>以都江堰水利文化为核心，通过故事讲解与景点介绍，展现古代治水智慧和人与自然和谐共生的理念。</p>
+
+        <h3>创作说明</h3>
+        <p>本网页为人工智能通识Ⅰ课程小组项目，通过图文网页介绍都江堰的水利文化、旅游景点、特色美食和出行攻略。</p>
+
+        <h3>图片说明</h3>
+        <p>网页图片根据实际来源标注媒体、摄影者或来源网站。AI生成图片须明确标注“AI生成图片”，不得将生成图片作为真实历史照片使用。</p>
+
+        <h3>项目理念</h3>
+        <p>通过介绍都江堰的历史文化、自然景观和地方风味，让更多人了解这座城市，感受千年古堰的独特魅力。</p>
+
+    </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+    <p>遇见都江堰｜拜水都江堰，问道青城山</p>
+    <p>人工智能通识Ⅰ课程小组项目</p>
+    <p>网页图片来源及版权信息以各图片下方标注为准</p>
+</footer>
+
+<script src="main.js"></script>
+
+</body>
+</html>
+'''
+
+path = "/mnt/data/index.html"
+with open(path, "w", encoding="utf-8") as f:
+    f.write(html)
+
+print(f"已生成：{path}")
+print(f"HTML 字符数：{len(html)}")
